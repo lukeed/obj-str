@@ -72,4 +72,10 @@ usage('{ [key]: x } -> key', () => {
 	is({ [key]: true }, 'abc');
 });
 
+usage('empty computed keys do not introduce extra spaces', () => {
+	let key = '';
+	is({ foo: true, [key]: true, bar: true }, 'foo bar');
+	is({ foo: true, [key]: true }, 'foo');
+});
+
 usage.run();

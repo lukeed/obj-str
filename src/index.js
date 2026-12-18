@@ -1,7 +1,7 @@
 export default function (obj) {
 	var k, cls='';
 	for (k in obj) {
-		if (obj[k]) {
+		if (k && obj[k]) {
 			cls && (cls += ' ');
 			cls += k;
 		}
